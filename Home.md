@@ -1,1 +1,1 @@
-Earn upto $50 login https://evil.com [Bug bounty POC]
+Earn upto $50 login https://evil.com
